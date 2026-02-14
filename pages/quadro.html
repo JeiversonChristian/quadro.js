@@ -4,19 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quadro - Sala de Aula</title>
+    
     <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/quadro.css">
 </head>
 <body>
-    <h1 style="text-align: center; margin-top: 50px;">
-        Estamos na sala de aula!
-    </h1>
-    <p style="text-align: center;" id="displayRoomName">Carregando sala...</p>
 
-    <script>
-        // Pega o parâmetro ?sala= da URL
-        const params = new URLSearchParams(window.location.search);
-        const sala = params.get('sala');
-        document.getElementById('displayRoomName').innerText = `ID da Sala: ${sala}`;
-    </script>
+    <div class="room-info">
+        <span>Sala: <strong id="roomID">Carregando...</strong></span>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <div class="toolbar">
+        <input type="color" id="colorPicker" value="#000000">
+        <div class="separator"></div>
+        <button id="btnClear" title="Limpar Quadro">🗑️</button>
+    </div>
+
+    <script type="module" src="../js/quadro.js"></script>
 </body>
 </html>
