@@ -27,6 +27,26 @@ Um quadro branco digital colaborativo em tempo real, focado em simplicidade e pe
 3. **Convide:** Copie a URL completa do seu navegador e envie para o aluno.
 4. **Interaja:** Tudo o que for desenhado será sincronizado instantaneamente para quem estiver naquele link.
 
+## Estrutura do Projeto
+
+```
+/quadro.js
+├── index.html           (Sua Home/Lobby)
+├── pages/
+│   ├── quadro.html      (Onde será o quadro branco - vamos criar o esqueleto hoje)
+│   └── contato.html     (Página futura de contato)
+├── css/
+│   ├── global.css       (Variáveis, Reset, Background de papel)
+│   ├── index.css        (Estilos exclusivos da Home)
+│   └── quadro.css       (Estilos exclusivos do Quadro - criaremos depois)
+├── js/
+│   ├── index.js         (Lógica da Home: pegar nome da sala e redirecionar)
+│   └── quadro.js        (Lógica do Quadro: Canvas + Firebase - criaremos depois)
+└── img/
+    └── qrcode.png
+```
+
 ---------------------------
 
 Desenvolvido com 💜 por Jeiverson Christian
+
